@@ -33,4 +33,4 @@ This project uses Machine Learning algorithms to classify SMS messages as Spam o
 Both models performed successfully with high accuracy in detecting spam messages.
 
 ## Author
-Muski Rana
+Muskan
